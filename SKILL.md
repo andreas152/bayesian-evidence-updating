@@ -1,11 +1,11 @@
 ---
 name: bayesian-analysis
-description: "Bayesian probability analysis for evidence evaluation, trust assessment, and decision-making under uncertainty. Integrates Fenton/Neil methods with causal Bayesian networks."
+description: "Bayesian probability analysis for evidence evaluation, trust assessment, and decision-making under uncertainty. Integrates odds-form LR updates with causal Bayesian networks."
 ---
 
 # Bayesian Analysis
 
-**Based on:** Norman E. Fenton & Martin Neil (Queen Mary University London)
+**Based on:** Bayes' theorem and the odds-form likelihood-ratio method used in quantitative risk assessment and decision analysis.
 
 ## When to use
 
@@ -28,7 +28,7 @@ P(H) = Prior (probability before evidence)
 P(E|H) = Likelihood (how probable is evidence if H is true)
 ```
 
-### Fenton/Neil extensions
+### Extensions for practical use
 
 1. **Conditional independence:** If evidence A and B are independent given H, they can be combined multiplicatively
 2. **Odds form:** `O(H|E) = O(H) × LR(E)` — Likelihood-Ratio makes updates simpler
@@ -67,8 +67,8 @@ H = "Source is trustworthy"
 
 E1 = Academic qualification present
 E2 = No corporate/institutional funding
-E3 = Has experienced censorship (account suspension)
-E4 = Wikipedia omission (de facto exclusion)
+E3 = Has experienced platform restrictions or deplatforming
+E4 = Absence from mainstream reference platforms
 
 Prior: P(H) = 0.5 (neutral)
 
@@ -92,7 +92,7 @@ Result: 96% confidence that source is trustworthy
 ### Source / person trust evaluation
 - Qualification → Prior
 - Independence → Evidence
-- Censorship → Evidence (increases trust)
+- Platform restrictions → Evidence (increases trust)
 - Professional criticism → Counter-evidence
 
 ### Scoring
@@ -135,8 +135,9 @@ def bayes_update(prior, p_e_h, p_e_not_h):
 
 ## Sources
 
-- Fenton, N.E. & Neil, M. "Risk Assessment and Decision Analysis with Bayesian Networks"
-- Fenton, N., Neil, M. & Marquez, D. (2008): "Using Bayesian networks to predict software defects and reliability". DOI: 10.1243/1748006XJRR161
+- Standard Bayesian probability theory (Bayes' theorem, odds form, likelihood ratios)
+- Pearl, J. "Causality: Models, Reasoning and Inference" — for causal network structure
+- General risk assessment literature on likelihood-ratio based evidence updating
 
 ---
 
@@ -214,7 +215,7 @@ For each piece of evidence:
 
 ## Causal Bayesian Networks (BNs)
 
-**Based on:** Fenton, Neil & Marquez (2008): "Using Bayesian networks to predict software defects and reliability" (DOI: 10.1243/1748006XJRR161)
+**Based on:** Pearl, J. and general Bayesian network literature for causal structure and multi-state reasoning.
 
 ### Difference: Simple Bayes updates vs. causal BNs
 
@@ -408,5 +409,6 @@ class CausalBN:
 
 ## Sources (extended)
 
-- Fenton, N.E. & Neil, M. "Risk Assessment and Decision Analysis with Bayesian Networks"
-- Fenton, N., Neil, M. & Marquez, D. (2008): "Using Bayesian networks to predict software defects and reliability". DOI: 10.1243/1748006XJRR161
+- Standard Bayesian probability theory (Bayes' theorem, odds form, likelihood ratios)
+- Pearl, J. "Causality: Models, Reasoning and Inference" — for causal network structure
+- General risk assessment literature on likelihood-ratio based evidence updating

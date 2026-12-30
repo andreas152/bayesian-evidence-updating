@@ -1,12 +1,12 @@
 # bayesian-analysis
 
-> Bayesian probability analysis for evidence evaluation, trust assessment, and decision-making under uncertainty. Built on Fenton/Neil methods.
+> Bayesian probability analysis for evidence evaluation, trust assessment, and decision-making under uncertainty. Built on the odds-form likelihood-ratio method and causal Bayesian networks.
 
 ## What this is
 
 An [OpenClaw](https://openclaw.ai) AgentSkill that gives your AI agent a structured framework for reasoning under uncertainty. Instead of gut feelings or binary verdicts, the agent works with explicit probabilities, likelihood ratios, and iteratively updated confidence levels.
 
-Based on the work of **Norman E. Fenton & Martin Neil** (Queen Mary University London), authors of *"Risk Assessment and Decision Analysis with Bayesian Networks"*.
+Based on Bayesian probability theory, the odds-form likelihood-ratio method, and causal Bayesian networks as used in quantitative risk assessment and decision analysis.
 
 ## What it does
 
@@ -42,7 +42,7 @@ Or manually: place `SKILL.md` in your agent's skill directory.
 ## What's included
 
 - `SKILL.md` — the full skill instructions loaded by the agent
-  - Core Bayes theorem + Fenton/Neil extensions
+  - Core Bayes theorem + odds-form LR extensions
   - Odds-form workflow (LR-based updates)
   - Causal BN structure with multi-state nodes
   - Worked examples with full calculations
@@ -59,8 +59,8 @@ MIT — provided as-is, without warranty. I use this skill myself. Issues may or
 
 Most AI agent decisions are presented as confident assertions. This skill makes the agent show its work: what prior it assumed, what evidence it considered, how much each piece moved the needle, and how robust the conclusion is. That transparency matters when decisions affect real people or real money.
 
-The Fenton/Neil approach was chosen because:
-1. It's academically grounded (Queen Mary University London, peer-reviewed)
+This approach was chosen because:
+1. It's grounded in established probability theory, not intuition
 2. The odds form is simple enough for an agent to apply consistently
 3. Likelihood ratios make evidence weighting explicit and debatable
 4. Sensitivity analysis prevents false confidence in fragile conclusions
