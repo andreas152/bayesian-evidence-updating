@@ -1,6 +1,6 @@
-# bayesian-analysis
+# bayesian-evidence-updating
 
-> Bayesian probability analysis for evidence evaluation, trust assessment, and decision-making under uncertainty. Built on the odds-form likelihood-ratio method and causal Bayesian networks.
+> Bayesian evidence updating for trust assessment and decision-making under uncertainty. Built on the odds-form likelihood-ratio method and causal Bayesian networks.
 
 ## What this is
 
@@ -29,7 +29,7 @@ Based on Bayesian probability theory, the odds-form likelihood-ratio method, and
 ## Installation
 
 ```bash
-openclaw skills install bayesian-analysis
+openclaw skills install bayesian-evidence-updating
 ```
 
 Or manually: place `SKILL.md` in your agent's skill directory.
@@ -42,8 +42,8 @@ Or manually: place `SKILL.md` in your agent's skill directory.
 ## What's included
 
 - `SKILL.md` — the full skill instructions loaded by the agent
-  - Core Bayes theorem + odds-form LR extensions
-  - Odds-form workflow (LR-based updates)
+  - Core Bayes theorem + odds-form LR method
+  - Evidence-to-posterior workflow
   - Causal BN structure with multi-state nodes
   - Worked examples with full calculations
   - Python and Node.js code snippets

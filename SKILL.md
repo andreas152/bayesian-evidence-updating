@@ -1,9 +1,9 @@
 ---
-name: bayesian-analysis
-description: "Bayesian probability analysis for evidence evaluation, trust assessment, and decision-making under uncertainty. Integrates odds-form LR updates with causal Bayesian networks."
+name: bayesian-evidence-updating
+description: "Bayesian evidence updating for trust assessment and decision-making under uncertainty. Integrates odds-form LR updates with causal Bayesian networks."
 ---
 
-# Bayesian Analysis
+# Bayesian Evidence Updating
 
 **Based on:** Bayes' theorem and the odds-form likelihood-ratio method used in quantitative risk assessment and decision analysis.
 
